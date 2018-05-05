@@ -1,3 +1,13 @@
+**Python in Post-Production**
+
+Nicholas Sy
+
+Dr. Ray Toal
+
+CMSI 499
+
+Spring 2018
+
 **Table of Contents**
 
 *    [Bibliography](https://github.com/nicholas-sy/postproduction/wiki/Bibliography)
