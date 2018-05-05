@@ -14,7 +14,7 @@ Spring 2018
 *    [Book Review](https://github.com/nicholas-sy/postproduction/wiki/Book-Review)
 *    [Long Paper](https://github.com/nicholas-sy/postproduction/wiki/Nicholas-Sy-Porfolio---Python-in-Post-Production): Creating Proxy Video Files from RED Footage
 *    [Short Paper](https://github.com/nicholas-sy/postproduction/wiki/Python-in-Post-Production-(Short-Paper)): Python in Post-Production
-*    [Tutorial Progress](https://github.com/nicholas-sy/postproduction/wiki/Tutorial-Progress)
+*    [Tutorial Progress](https://github.com/nicholas-sy/postproduction/wiki/Tutorial-Progress) (blog)
 
 **Summary**
 
