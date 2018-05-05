@@ -1,7 +1,11 @@
 Nicholas Sy
+
 Prof. Toal
+
 CMSI 499
+
 30 April 2018
+
 Book Review: Vladislav Kazakov, The Role of Python in Visual Effects Pipeline
 	Vladislav Kazakov’s paper, “The Role of Python in Visual Effects Pipeline,” serves as a good introduction and primer as to how Python programming can be integrated in post-production workflows, especially in visual effects pipelines. In rather simple and straightforward language, Kazakov is able to explain to laypeople, filmmakers, and computer programmers how visual effects and Python overlap.
 	In the first half of the paper, Kazakov describes the typical uses of Python in visual effects pipelines. He sets the stage for the existence of such pipelines with the recent demands of visual-effects heavy films, such as Jurassic Park or an Avengers film, as well as computer-animated films, such as Toy Story and Kung Fu Panda. Kazakov stresses how greater efficiency is always desired in visual effects pipelines, as the demand for visual effects, in greater numbers and complexity, continues to rise in the film industry. Any program that can automate repetitive tasks and minimize human error, Kazakov argues, can increase the efficiency of these pipelines.
