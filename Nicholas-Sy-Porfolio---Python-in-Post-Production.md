@@ -14,6 +14,8 @@ Spring 2018
 *    [Book Review](https://github.com/nicholas-sy/postproduction/wiki/Book-Review)
 *    [Long Paper](https://github.com/nicholas-sy/postproduction/wiki/Nicholas-Sy-Porfolio---Python-in-Post-Production): Creating Proxy Video Files from RED Footage
 *    [Short Paper](https://github.com/nicholas-sy/postproduction/wiki/Python-in-Post-Production-(Short-Paper)): Python in Post-Production
+*    [Final Project](https://github.com/nicholas-sy/postproduction/blob/master/4K_Red_Raw_MP4_v4.py)
+*    Selected Problems: [Euler #1](https://github.com/nicholas-sy/postproduction/blob/master/EulerProblem1_v2.py) [Euler #2](https://github.com/nicholas-sy/postproduction/blob/master/EulerProblem002.py) - Codingbat progress also shared via email.
 *    [Tutorial Progress](https://github.com/nicholas-sy/postproduction/wiki/Tutorial-Progress) (blog)
 
 **Summary**
